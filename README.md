@@ -6,6 +6,13 @@
 
 形态与交互参照 [GlassSky01/Gifer](https://github.com/GlassSky01/Gifer)（Gifer 输出 GIF，本项目输出 APNG）。
 
+```bash
+git clone https://github.com/LuXingChuan01/apng-maker.git
+cd apng-maker
+```
+
+然后双击 `index.html`。
+
 ---
 
 ## 使用方法
